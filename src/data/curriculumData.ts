@@ -71,10 +71,11 @@ export const curriculumData: BranchCurriculum[] = [
         totalCredits: 18,
         courses: [
           { code: "CSL351", name: "Computer Networks", ltpc: "3-0-2-4", category: "PC", credits: 4 },
-          { code: "CSLXXX", name: "Program Elective", ltpc: "X-X-X-6", category: "PE", credits: 6 },
+          { code: "CSLXXX", name: "Program Elective", ltpc: "X-X-X-3", category: "PE", credits: 3 },
           { code: "CSLXXX", name: "Open Elective", ltpc: "X-X-X-3", category: "OE", credits: 3 },
           { code: "UGQ301", name: "Interdisciplinary Undergraduate Project", ltpc: "0-0-6-3", category: "PC", credits: 3 },
-          { code: "LAXXX", name: "LA Courses", ltpc: "X-X-X-2", category: "LA", credits: 2 }
+          { code: "LAXXX", name: "LA Courses", ltpc: "X-X-X-2", category: "LA", credits: 2 },
+          { code: "CSP352", name: "AI-Augmented Software Development", ltpc: "1-0-4-3", category: "PC", credits: 3 }
         ]
       },
       {
@@ -90,8 +91,7 @@ export const curriculumData: BranchCurriculum[] = [
         semester: 8,
         totalCredits: 17,
         courses: [
-          { code: "CSQ402", name: "BTech Project-II", ltpc: "0-0-6-3", category: "PC", credits: 3 },
-          { code: "CSLXXX", name: "Program Elective", ltpc: "X-X-X-8", category: "PE", credits: 8 },
+          { code: "CSLXXX", name: "Program Elective", ltpc: "X-X-X-11", category: "PE", credits: 11 },
           { code: "CSLXXX", name: "Open Elective", ltpc: "X-X-X-6", category: "OE", credits: 6 }
         ]
       }
@@ -172,7 +172,7 @@ export const curriculumData: BranchCurriculum[] = [
           { code: "DSL353", name: "Information Security", ltpc: "3-0-0-3", category: "PC", credits: 3 },
           { code: "DSQ401", name: "BTech Project-I", ltpc: "0-0-6-3", category: "PC", credits: 3 },
           { code: "UGQ301", name: "Interdisciplinary Undergraduate Project", ltpc: "0-0-6-3", category: "PC", credits: 3 },
-          { code: "DSPE", name: "Program Elective", ltpc: "X-X-X-3", category: "PE", credits: 3 },
+          { code: "CSP352", name: "AI-Augmented Software Development", ltpc: "1-0-4-3", category: "PC", credits: 3 },
           { code: "LAXXX", name: "LA Courses", ltpc: "X-X-X-2", category: "LA", credits: 2 }
         ]
       },
@@ -180,8 +180,7 @@ export const curriculumData: BranchCurriculum[] = [
         semester: 7,
         totalCredits: 17,
         courses: [
-          { code: "DSQ402", name: "BTech Project-II", ltpc: "0-0-6-3", category: "PC", credits: 3 },
-          { code: "DSPE", name: "Program Elective", ltpc: "X-X-X-8", category: "PE", credits: 8 },
+          { code: "DSPE", name: "Program Elective", ltpc: "X-X-X-11", category: "PE", credits: 11 },
           { code: "DSOE", name: "Open Elective", ltpc: "X-X-X-6", category: "OE", credits: 6 }
         ]
       },
